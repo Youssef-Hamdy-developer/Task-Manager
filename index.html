@@ -1,13 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
-</head>
-<body>
-    
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1 class="title">My tasks</h1>
+      <p class="subtitle" id="task-count">0 tasks left</p>
+
+      <form class="add-form" id="task-form">
+        <input
+          class="add-input"
+          id="task-input"
+          type="text"
+          placeholder="Add a new task"
+        />
+        <button class="add-btn" type="submit">Add</button>
+      </form>
+
+      <div class="filter-container">
+        <button class="filter-btn">All</button>
+        <button class="filter-btn">Active</button>
+        <button class="filter-btn">Done</button>
+      </div>
+
+      <ul class="task-list" id="task-list"></ul>
+    </main>
+
     <script src="js/main.js"></script>
-</body>
+  </body>
 </html>
